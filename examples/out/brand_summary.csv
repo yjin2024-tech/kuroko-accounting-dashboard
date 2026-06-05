@@ -1,0 +1,4 @@
+brand_key,brand_name,sales,cogs,ad_spend,operating_expense,contribution_profit,avg_gross_margin_pct,months,review_notes
+sakura,Sakura Apparel,4015000,1453000,580000,495000,1487000,63.8,3,ok
+aozora,Aozora Kitchen,2520000,960000,780000,335000,445000,61.9,3,ad rate over 30%
+trial,Unmapped: trial,120000,0,0,20000,100000,100.0,1,brand mapping missing

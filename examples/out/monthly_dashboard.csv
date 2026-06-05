@@ -1,0 +1,8 @@
+month,brand_key,brand_name,segment,sales,cogs,ad_spend,operating_expense,gross_profit,contribution_profit,gross_margin_pct,ad_rate_pct,review_notes
+2026-01,aozora,Aozora Kitchen,D2C food,820000,310000,280000,110000,510000,120000,62.2,34.1,ad rate over 30%
+2026-01,sakura,Sakura Apparel,D2C apparel,1280000,460000,180000,160000,820000,480000,64.1,14.1,ok
+2026-01,trial,Unmapped: trial,needs review,120000,0,0,20000,120000,100000,100.0,0.0,brand mapping missing
+2026-02,aozora,Aozora Kitchen,D2C food,760000,295000,240000,105000,465000,120000,61.2,31.6,ad rate over 30%
+2026-02,sakura,Sakura Apparel,D2C apparel,1410000,505000,210000,170000,905000,525000,64.2,14.9,ok
+2026-03,aozora,Aozora Kitchen,D2C food,940000,355000,260000,120000,585000,205000,62.2,27.7,ok
+2026-03,sakura,Sakura Apparel,D2C apparel,1325000,488000,190000,165000,837000,482000,63.2,14.3,ok

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuroko Accounting Dashboard Demo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18202f;
+      --muted: #647082;
+      --line: #d9e0ea;
+      --panel: #ffffff;
+      --bg: #f5f7fa;
+      --accent: #0f766e;
+      --warn: #a15c00;
+      --danger: #b42318;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      width: min(1120px, calc(100vw - 32px));
+      margin: 0 auto;
+      padding: 32px 0 48px;
+    }
+    header {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 42px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 30px 0 12px;
+      font-size: 20px;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .kpi {
+      min-width: 0;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .label {
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .value {
+      margin-top: 4px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 880px;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    th {
+      background: #edf3f7;
+      color: #344255;
+      font-weight: 700;
+    }
+    td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .ok { color: var(--accent); font-weight: 600; }
+    .warn { color: var(--warn); font-weight: 600; }
+    .danger { color: var(--danger); font-weight: 600; }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--accent);
+      background: #eef8f5;
+      color: #244a45;
+    }
+    @media (max-width: 640px) {
+      main { width: min(100vw - 20px, 1120px); padding-top: 22px; }
+      .value { font-size: 20px; }
+      th, td { padding: 9px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Kuroko Accounting Dashboard Demo</h1>
+      <p>会計 API 連携を想定した架空データから、管理会計の確認用 dashboard を生成したサンプルです。</p>
+    </header>
+
+    <section class="kpis" aria-label="summary">
+      <div class="kpi"><div class="label">Sales</div><div class="value">6,655,000円</div></div>
+      <div class="kpi"><div class="label">Gross Profit</div><div class="value">4,242,000円</div></div>
+      <div class="kpi"><div class="label">Ad Spend</div><div class="value">1,360,000円</div></div>
+      <div class="kpi"><div class="label">Contribution Profit</div><div class="value">2,032,000円</div></div>
+    </section>
+
+    <h2>Brand Summary</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Brand</th><th>Sales</th><th>Ad Spend</th><th>Contribution Profit</th><th>Gross Margin</th><th>Review</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sakura Apparel</td><td class="num">4,015,000</td><td class="num">580,000</td><td class="num">1,487,000</td><td class="num">63.8%</td><td class="ok">ok</td></tr>
+          <tr><td>Aozora Kitchen</td><td class="num">2,520,000</td><td class="num">780,000</td><td class="num">445,000</td><td class="num">61.9%</td><td class="warn">ad rate over 30%</td></tr>
+          <tr><td>Unmapped: trial</td><td class="num">120,000</td><td class="num">0</td><td class="num">100,000</td><td class="num">100.0%</td><td class="danger">brand mapping missing</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Monthly Dashboard</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Month</th><th>Brand</th><th>Sales</th><th>COGS</th><th>Ad</th><th>Ops</th><th>Contribution</th><th>Ad Rate</th><th>Review</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2026-01</td><td>Aozora Kitchen</td><td class="num">820,000</td><td class="num">310,000</td><td class="num">280,000</td><td class="num">110,000</td><td class="num">120,000</td><td class="num">34.1%</td><td class="warn">ad rate over 30%</td></tr>
+          <tr><td>2026-01</td><td>Sakura Apparel</td><td class="num">1,280,000</td><td class="num">460,000</td><td class="num">180,000</td><td class="num">160,000</td><td class="num">480,000</td><td class="num">14.1%</td><td class="ok">ok</td></tr>
+          <tr><td>2026-01</td><td>Unmapped: trial</td><td class="num">120,000</td><td class="num">0</td><td class="num">0</td><td class="num">20,000</td><td class="num">100,000</td><td class="num">0.0%</td><td class="danger">brand mapping missing</td></tr>
+          <tr><td>2026-02</td><td>Aozora Kitchen</td><td class="num">760,000</td><td class="num">295,000</td><td class="num">240,000</td><td class="num">105,000</td><td class="num">120,000</td><td class="num">31.6%</td><td class="warn">ad rate over 30%</td></tr>
+          <tr><td>2026-02</td><td>Sakura Apparel</td><td class="num">1,410,000</td><td class="num">505,000</td><td class="num">210,000</td><td class="num">170,000</td><td class="num">525,000</td><td class="num">14.9%</td><td class="ok">ok</td></tr>
+          <tr><td>2026-03</td><td>Aozora Kitchen</td><td class="num">940,000</td><td class="num">355,000</td><td class="num">260,000</td><td class="num">120,000</td><td class="num">205,000</td><td class="num">27.7%</td><td class="ok">ok</td></tr>
+          <tr><td>2026-03</td><td>Sakura Apparel</td><td class="num">1,325,000</td><td class="num">488,000</td><td class="num">190,000</td><td class="num">165,000</td><td class="num">482,000</td><td class="num">14.3%</td><td class="ok">ok</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note">この report は架空データから生成しています。実案件では API 権限、月額上限、確認責任者、例外時の手順を決めたうえで小さく PoC 化します。</p>
+  </main>
+</body>
+</html>

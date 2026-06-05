@@ -1,0 +1,10 @@
+{
+  "name": "kuroko-accounting-dashboard-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node src/build-dashboard.mjs",
+    "verify": "node src/build-dashboard.mjs --verify"
+  }
+}

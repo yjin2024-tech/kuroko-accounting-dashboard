@@ -1,0 +1,21 @@
+date,brand_key,account,kind,amount,memo
+2026-01-05,sakura,Sales,sales,1280000,January online sales
+2026-01-13,sakura,Cost of goods,cogs,460000,Product cost
+2026-01-25,sakura,Operations,operating_expense,160000,Fulfillment and tools
+2026-01-06,aozora,Sales,sales,820000,January subscription sales
+2026-01-14,aozora,Cost of goods,cogs,310000,Food material cost
+2026-01-26,aozora,Operations,operating_expense,110000,Shipping tools
+2026-01-30,trial,Sales,sales,120000,Unmapped trial brand sample
+2026-01-31,trial,Operations,operating_expense,20000,Unmapped trial operating cost
+2026-02-04,sakura,Sales,sales,1410000,February online sales
+2026-02-12,sakura,Cost of goods,cogs,505000,Product cost
+2026-02-24,sakura,Operations,operating_expense,170000,Fulfillment and tools
+2026-02-05,aozora,Sales,sales,760000,February subscription sales
+2026-02-15,aozora,Cost of goods,cogs,295000,Food material cost
+2026-02-25,aozora,Operations,operating_expense,105000,Shipping tools
+2026-03-04,sakura,Sales,sales,1325000,March online sales
+2026-03-13,sakura,Cost of goods,cogs,488000,Product cost
+2026-03-24,sakura,Operations,operating_expense,165000,Fulfillment and tools
+2026-03-06,aozora,Sales,sales,940000,March subscription sales
+2026-03-16,aozora,Cost of goods,cogs,355000,Food material cost
+2026-03-26,aozora,Operations,operating_expense,120000,Shipping tools
