@@ -1,8 +1,14 @@
 # Kuroko Accounting Dashboard Demo
 
+[![verify](https://github.com/yjin2024-tech/kuroko-accounting-dashboard/actions/workflows/verify.yml/badge.svg)](https://github.com/yjin2024-tech/kuroko-accounting-dashboard/actions/workflows/verify.yml)
+
 会計 API 連携を想定した、架空データの管理会計ダッシュボード demo です。
 
 この repo は、実際の freee API キーや顧客データを使わずに、会計データを取り込み、ブランド別・月別の確認用 dashboard を生成する流れを示します。
+
+![架空データから生成した管理会計 dashboard レポート（examples/out/report.html）](docs/report-screenshot.png)
+
+上の画像は `npm run demo` が生成する `examples/out/report.html` の出力例です。広告費率が高い月やマスタ未登録データは review 列で色分けされ、人が確認しやすい形になっています。
 
 ## 何をする demo か
 
@@ -72,3 +78,7 @@ examples/input/ad_spend.csv
 - 完全自動の経営判断。
 
 この demo は、業務データを安全な架空サンプルに置き換えたうえで、自動化の進め方と出力イメージを共有するためのものです。
+
+## License
+
+MIT License. 詳細は [LICENSE](LICENSE) を参照してください。
